@@ -1,0 +1,153 @@
+name: Build IPA & APK
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  FLUTTER_VERSION: '3.47.6'
+
+jobs:
+  android:
+    name: Android APK (compressed)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Prepare release signing (optional secrets)
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > android/app/release.jks
+            cat > android/key.properties <<EOF
+          storePassword=$ANDROID_STORE_PASSWORD
+          keyPassword=$ANDROID_KEY_PASSWORD
+          keyAlias=$ANDROID_KEY_ALIAS
+          storeFile=app/release.jks
+          EOF
+          fi
+
+      - name: Resolve version
+        run: |
+          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          echo "APP_VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "Version: $VERSION"
+
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --release
+
+      - name: Verify compressed APK
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          BT=$(ls "$ANDROID_SDK_ROOT/build-tools" | sort -V | tail -1)
+          "$ANDROID_SDK_ROOT/build-tools/$BT/aapt2" dump xmltree "$APK" --file AndroidManifest.xml \
+            | grep -q 'extractNativeLibs.*true'
+          mkdir -p dist
+          cp "$APK" "dist/GleamTV-${APP_VERSION}-android-universal.apk"
+          sha256sum "dist/GleamTV-${APP_VERSION}-android-universal.apk" \
+            | awk '{print $1}' > "dist/GleamTV-${APP_VERSION}-android-universal.apk.sha256"
+          ls -lh dist/GleamTV-${APP_VERSION}-android-universal.apk
+          cat "dist/GleamTV-${APP_VERSION}-android-universal.apk.sha256"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GleamTV-android-apk
+          path: dist/GleamTV-${{ env.APP_VERSION }}-android-universal.apk*
+          if-no-files-found: error
+
+  ios:
+    name: iOS unsigned IPA
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Resolve version
+        run: |
+          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          echo "APP_VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "Version: $VERSION"
+
+      - run: flutter pub get
+
+      - name: Build unsigned iOS app
+        run: flutter build ios --release --no-codesign
+
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p dist/Payload
+          cp -R build/ios/iphoneos/Runner.app dist/Payload/
+          (cd dist && zip -qry "GleamTV-${APP_VERSION}-ios-unsigned.ipa" Payload)
+          rm -rf dist/Payload
+          shasum -a 256 "dist/GleamTV-${APP_VERSION}-ios-unsigned.ipa" \
+            | awk '{print $1}' > "dist/GleamTV-${APP_VERSION}-ios-unsigned.ipa.sha256"
+          ls -lh dist/GleamTV-${APP_VERSION}-ios-unsigned.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GleamTV-ios-ipa
+          path: dist/GleamTV-${{ env.APP_VERSION }}-ios-unsigned.ipa*
+          if-no-files-found: error
+
+  release:
+    name: GitHub Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, ios]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve version
+        run: |
+          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
+          echo "APP_VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: GleamTV-android-apk
+          path: dist
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: GleamTV-ios-ipa
+          path: dist
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: GleamTV v${{ env.APP_VERSION }}
+          body: |
+            GleamTV ${{ env.APP_VERSION }}
+
+            - Android：通用 APK（已压缩构建，release 签名）
+            - iOS：未签名 IPA（需自行签名安装）
+          files: dist/*
+          draft: false
+          prerelease: false

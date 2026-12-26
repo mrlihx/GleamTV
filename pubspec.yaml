@@ -1,0 +1,39 @@
+name: gleamtv
+description: "GleamTV：个人使用的 Flutter 电视直播客户端，支持 Android、iOS 与 Android TV。"
+license: GPL-3.0-only
+publish_to: 'none'
+version: 1.4.0+5
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  video_player: ^2.14.1
+  http: ^1.7.0
+  shared_preferences: ^2.5.6
+  device_info_plus: ^13.3.0
+  package_info_plus: ^10.2.2
+  wakelock_plus: ^1.8.2
+  crypto: ^3.0.8
+  screen_brightness: ^2.1.12
+  volume_controller: ^3.7.1
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/builtin_channels.json
+    - assets/data/channel_logos/
+    - assets/branding/app_icon_256.png

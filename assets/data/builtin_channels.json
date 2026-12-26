@@ -1,0 +1,756 @@
+{
+  "version": 2,
+  "channels": [
+    {
+      "id": "cctv1",
+      "name": "CCTV-1 综合",
+      "pid": "600001859",
+      "cnlid": "2024078203",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024078201",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2 财经",
+      "pid": "600001800",
+      "cnlid": "2024075403",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024075401",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv3",
+      "name": "CCTV-3 综艺",
+      "pid": "600001801",
+      "cnlid": "2024068503",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024068501",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv4",
+      "name": "CCTV-4 中文国际",
+      "pid": "600001814",
+      "cnlid": "2029797103",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2029797101",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv5",
+      "name": "CCTV-5 体育",
+      "pid": "600001818",
+      "cnlid": "2024078403",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024078401",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv5p",
+      "name": "CCTV-5+ 赛事",
+      "pid": "600001817",
+      "cnlid": "2024078003",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024078001",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv6",
+      "name": "CCTV-6 电影",
+      "pid": "600108442",
+      "cnlid": "2013693901",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2013693901",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv7",
+      "name": "CCTV-7 军事",
+      "pid": "600004092",
+      "cnlid": "2024072003",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024072001",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv8",
+      "name": "CCTV-8 电视剧",
+      "pid": "600001803",
+      "cnlid": "2029793003",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2029793001",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv9",
+      "name": "CCTV-9 纪录",
+      "pid": "600004078",
+      "cnlid": "2024078603",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024078601",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv10",
+      "name": "CCTV-10 科教",
+      "pid": "600001805",
+      "cnlid": "2024078703",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024078701",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "pid": "600001806",
+      "cnlid": "2027248703",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027248701",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv12",
+      "name": "CCTV-12 社会与法",
+      "pid": "600001807",
+      "cnlid": "2027248803",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027248801",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv13",
+      "name": "CCTV-13 新闻",
+      "pid": "600001811",
+      "cnlid": "2029797203",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2029797201",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv14",
+      "name": "CCTV-14 少儿",
+      "pid": "600001809",
+      "cnlid": "2027248903",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027248901",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15 音乐",
+      "pid": "600001815",
+      "cnlid": "2027249003",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027249001",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv16",
+      "name": "CCTV-16 奥林匹克",
+      "pid": "600098637",
+      "cnlid": "2027249103",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027249101",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv16k",
+      "name": "CCTV-16(4K)",
+      "pid": "600099502",
+      "cnlid": "2027249303",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027249301",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv17",
+      "name": "CCTV-17 农业",
+      "pid": "600001810",
+      "cnlid": "2027249403",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2027249401",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv4k",
+      "name": "CCTV-4K 超高清",
+      "pid": "600002264",
+      "cnlid": "2029810303",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2029810301",
+      "quality": "HD"
+    },
+    {
+      "id": "cctv8k",
+      "name": "CCTV-8K",
+      "pid": "600156816",
+      "cnlid": "2026774121",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2026774101",
+      "quality": "HD"
+    },
+    {
+      "id": "cetv1",
+      "name": "中国教育1台",
+      "pid": "600171827",
+      "cnlid": "2022823801",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2022823801",
+      "quality": "HD"
+    },
+    {
+      "id": "cgne",
+      "name": "CGN英文台",
+      "pid": "600014550",
+      "cnlid": "2024181703",
+      "group": "cctv",
+      "source": "ysp",
+      "bkCnlid": "2024181701",
+      "quality": "HD"
+    },
+    {
+      "id": "jsws",
+      "name": "江苏卫视",
+      "pid": "600002521",
+      "cnlid": "2024171103",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024171103",
+      "quality": "HD"
+    },
+    {
+      "id": "hnws",
+      "name": "湖南卫视",
+      "pid": "600002475",
+      "cnlid": "2024054803",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024054803",
+      "quality": "HD"
+    },
+    {
+      "id": "zjws",
+      "name": "浙江卫视",
+      "pid": "600002520",
+      "cnlid": "2024054703",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024054703",
+      "quality": "HD"
+    },
+    {
+      "id": "bjws",
+      "name": "北京卫视",
+      "pid": "600002309",
+      "cnlid": "2024052703",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024052703",
+      "quality": "HD"
+    },
+    {
+      "id": "dfws",
+      "name": "东方卫视",
+      "pid": "600002483",
+      "cnlid": "2024054503",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024054503",
+      "quality": "HD"
+    },
+    {
+      "id": "henws",
+      "name": "河南卫视",
+      "pid": "600002525",
+      "cnlid": "2029797303",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2029797303",
+      "quality": "HD"
+    },
+    {
+      "id": "hebws",
+      "name": "河北卫视",
+      "pid": "600002493",
+      "cnlid": "2024171503",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024171503",
+      "quality": "HD"
+    },
+    {
+      "id": "ahws",
+      "name": "安徽卫视",
+      "pid": "600002532",
+      "cnlid": "2024171403",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024171403",
+      "quality": "HD"
+    },
+    {
+      "id": "tjws",
+      "name": "天津卫视",
+      "pid": "600152137",
+      "cnlid": "2019927003",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2019927003",
+      "quality": "HD"
+    },
+    {
+      "id": "sdws",
+      "name": "山东卫视",
+      "pid": "600002513",
+      "cnlid": "2029787903",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2029787903",
+      "quality": "HD"
+    },
+    {
+      "id": "sxws",
+      "name": "山西卫视",
+      "pid": "600190407",
+      "cnlid": "2025560803",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025560803",
+      "quality": "HD"
+    },
+    {
+      "id": "dnws",
+      "name": "东南卫视",
+      "pid": "600002484",
+      "cnlid": "2024061503",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061503",
+      "quality": "HD"
+    },
+    {
+      "id": "hbws",
+      "name": "湖北卫视",
+      "pid": "600002508",
+      "cnlid": "2024171203",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024171203",
+      "quality": "HD"
+    },
+    {
+      "id": "jxws",
+      "name": "江西卫视",
+      "pid": "600002503",
+      "cnlid": "2024061703",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061703",
+      "quality": "HD"
+    },
+    {
+      "id": "shxws",
+      "name": "陕西卫视",
+      "pid": "600190400",
+      "cnlid": "2029795103",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2029795103",
+      "quality": "HD"
+    },
+    {
+      "id": "lnws",
+      "name": "辽宁卫视",
+      "pid": "600002505",
+      "cnlid": "2024171303",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024171303",
+      "quality": "HD"
+    },
+    {
+      "id": "jlws",
+      "name": "吉林卫视",
+      "pid": "600190405",
+      "cnlid": "2025561503",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025561503",
+      "quality": "HD"
+    },
+    {
+      "id": "hebs",
+      "name": "黑龙江卫视",
+      "pid": "600002498",
+      "cnlid": "2029797003",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2029797003",
+      "quality": "HD"
+    },
+    {
+      "id": "ynws",
+      "name": "云南卫视",
+      "pid": "600190402",
+      "cnlid": "2025561303",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025561303",
+      "quality": "HD"
+    },
+    {
+      "id": "gzws",
+      "name": "贵州卫视",
+      "pid": "600002490",
+      "cnlid": "2024061603",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061603",
+      "quality": "HD"
+    },
+    {
+      "id": "scws",
+      "name": "四川卫视",
+      "pid": "600002516",
+      "cnlid": "2024061403",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061403",
+      "quality": "HD"
+    },
+    {
+      "id": "cqws",
+      "name": "重庆卫视",
+      "pid": "600002531",
+      "cnlid": "2024061103",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061103",
+      "quality": "HD"
+    },
+    {
+      "id": "hainanws",
+      "name": "海南卫视",
+      "pid": "600002506",
+      "cnlid": "2024055603",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024055603",
+      "quality": "HD"
+    },
+    {
+      "id": "gdws",
+      "name": "广东卫视",
+      "pid": "600002485",
+      "cnlid": "2024060903",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024060903",
+      "quality": "HD"
+    },
+    {
+      "id": "gxws",
+      "name": "广西卫视",
+      "pid": "600002509",
+      "cnlid": "2024060703",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024060703",
+      "quality": "HD"
+    },
+    {
+      "id": "szws",
+      "name": "深圳卫视",
+      "pid": "600002481",
+      "cnlid": "2024061303",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2024061303",
+      "quality": "HD"
+    },
+    {
+      "id": "nmgws",
+      "name": "内蒙古卫视",
+      "pid": "600190401",
+      "cnlid": "2025561203",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025561203",
+      "quality": "HD"
+    },
+    {
+      "id": "gansuws",
+      "name": "甘肃卫视",
+      "pid": "600190408",
+      "cnlid": "2025561703",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025561703",
+      "quality": "HD"
+    },
+    {
+      "id": "qhws",
+      "name": "青海卫视",
+      "pid": "600190406",
+      "cnlid": "2025559103",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025559103",
+      "quality": "HD"
+    },
+    {
+      "id": "xzws",
+      "name": "西藏卫视",
+      "pid": "600190403",
+      "cnlid": "2025558003",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025558003",
+      "quality": "HD"
+    },
+    {
+      "id": "xinjiangws",
+      "name": "新疆卫视",
+      "pid": "600152138",
+      "cnlid": "2050898603",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2050898603",
+      "quality": "HD"
+    },
+    {
+      "id": "ningxiaws",
+      "name": "宁夏卫视",
+      "pid": "600190737",
+      "cnlid": "2025608503",
+      "group": "satellite",
+      "source": "ysp",
+      "bkCnlid": "2025608503",
+      "quality": "HD"
+    },
+    {
+      "id": "jsws4kpro",
+      "name": "江苏卫视4K",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsws4kpro",
+      "path": "/4klive/",
+      "quality": "4K"
+    },
+    {
+      "id": "jszypro",
+      "name": "江苏综艺",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jszypro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jsyspro",
+      "name": "江苏影视",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsyspro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jscspro",
+      "name": "江苏城市",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jscspro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jsxwpro",
+      "name": "江苏新闻",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsxwpro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jsjypro",
+      "name": "江苏教育",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsjypro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jsxxpro",
+      "name": "江苏休闲",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsxxpro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "jsgjpro",
+      "name": "江苏国际",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "jsgjpro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "ymktpro",
+      "name": "优漫卡通",
+      "group": "local",
+      "source": "jstv",
+      "streamId": "ymktpro",
+      "path": "/applive/",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-0",
+      "name": "广州电视",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-7",
+      "name": "广州新闻",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-1",
+      "name": "哈尔滨电影",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-2",
+      "name": "哈尔滨综合",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-3",
+      "name": "吉林都市",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-4",
+      "name": "吉林乡村",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-5",
+      "name": "吉林生活",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-6",
+      "name": "吉林影视",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-8",
+      "name": "农林卫视",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://124.116.183.146:9901/tsfile/live/1004_1.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-9",
+      "name": "山东教育",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-10",
+      "name": "四平综合",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-11",
+      "name": "通化新闻",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-12",
+      "name": "赤峰综合",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-13",
+      "name": "香港卫视",
+      "group": "local",
+      "source": "direct",
+      "streamId": "https://hkstv.tv/api/m3u8-proxy?url=http%3A%2F%2Fwebcast.hkstv.tv%2Flivestream%2Fmutfysrq%2Fplaylist.m3u8",
+      "quality": "HD"
+    },
+    {
+      "id": "iptv-14",
+      "name": "金鹰卡通",
+      "group": "local",
+      "source": "direct",
+      "streamId": "http://59.39.89.130:60901/tsfile/live/0125_25.m3u8?key=txiptv&playlive=1&authid=0",
+      "quality": "HD"
+    }
+  ]
+}
